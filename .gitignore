@@ -1,0 +1,38 @@
+# Data
+data/raw/
+data/processed/
+
+# Model artifacts (large binary files)
+models/artifacts/best_model.pkl
+models/artifacts/preprocessor.pkl
+
+# MLflow runs
+mlruns/
+
+# Reports / charts
+reports/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+pipeline.log
+
+# Pytest
+.pytest_cache/
+
+# Env
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
