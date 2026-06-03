@@ -100,9 +100,3 @@ pytest tests/ -v
 
 ---
 
-## 🎯 Interview Talking Points
-
-- **Why SMOTE?** The dataset has ~26% churn rate. SMOTE synthesizes minority-class samples to prevent the model from learning a trivial "always predict no-churn" baseline.
-- **Why ROC-AUC?** It's threshold-agnostic — critical in churn where the business may want to tune the recall/precision tradeoff differently for different campaigns.
-- **Data Leakage Prevention:** The `ChurnPreprocessor` is fit *only* on training data, then applied to test — no leakage from `StandardScaler` or `LabelEncoder`.
-- **MLflow:** Every training run is logged with params, metrics, and model artifact — enabling full reproducibility and A/B comparison.
